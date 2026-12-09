@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hennet Jean O. Perez | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">HENNET<span>.</span></a>
+
+            <button class="menu-toggle" id="menuToggle">☰</button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="image-carrousel" id="home">
+
+        <div class="image-carrousel-slides">
+
+            <div class="image-carrousel-slide active"
+                 style="background-image: url('img/a.jfif')">
+            </div>
+
+            <div class="image-carrousel-slide"
+                 style="background-image: url('img/d.jpg')">
+            </div>
+
+            <div class="image-carrousel-slide"
+                 style="background-image: url('img/r.jfif')">
+            </div>
+
+        </div>
+
+        <div class="image-carrousel-overlay"></div>
+
+        <div class="image-carrousel-content">
+            <h3>Hello, I'm</h3>
+            <h1>Hennet O. Perez</h1>
+            <h2>Software Developer | Computer Science</h2>
+
+            <p>
+                I write software that solves real problems.
+                I work with Python and JavaScript, and I
+                focus on data structures, algorithms, and
+                computer graphics.
+            </p>
+
+            <div class="image-carrousel-buttons">
+                <a href="#projects" class="btn">My Projects</a>
+            </div>
+        </div>
+
+        <div class="image-carrousel-image">
+            <img src="img/portrait-cutout.png" alt="Hennet profile portrait">
+        </div>
+
+        <button class="image-carrousel-prev" id="previousImage"
+                aria-label="Previous slide">&#10094;</button>
+
+        <button class="image-carrousel-next" id="nextImage"
+                aria-label="Next slide">&#10095;</button>
+
+        <div class="image-carrousel-dots">
+
+            <button class="image-carrousel-dot active" data-slide="0"
+                    aria-label="Slide 1"></button>
+
+            <button class="image-carrousel-dot" data-slide="1"
+                    aria-label="Slide 2"></button>
+
+            <button class="image-carrousel-dot" data-slide="2"
+                    aria-label="Slide 3"></button>
+
+        </div>
+
+    </section>
+
+    </section>
+
+    <section class="section skills" id="skills">
+
+        <h2 class="section-title">My Skills</h2>
+
+        <p class="description">
+            The tools and techniques I use in my work.
+        </p>
+
+        <div class="skills-container">
+
+            <div class="skill-card">
+                <span>💻</span>
+                <h3>Software Development</h3>
+                <p>Designing, coding, testing, and debugging</p>
+            </div>
+
+            <div class="skill-card">
+                <span>🐍</span>
+                <h3>Python</h3>
+                <p>Scripting, automation, and problem solving</p>
+            </div>
+
+            <div class="skill-card">
+                <span>🧊</span>
+                <h3>Computer Graphics</h3>
+                <p>2D and 3D rendering with Python and p5.js</p>
+            </div>
+
+            <div class="skill-card">
+                <span>🗂️</span>
+                <h3>Data Structures and Algorithms</h3>
+                <p>Efficient, well-organized code</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section projects" id="projects">
+
+        <h2 class="section-title">My Projects</h2>
+
+        <p class="description">
+            A selection of software and graphics projects I have built.
+        </p>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+                <img src="img/cone-python.png"
+                     alt="Cone drawn with Python turtle">
+
+                <div class="project-info">
+                    <h3>Cone Drawing in Python</h3>
+                    <p>
+                        A cone drawn with Python turtle graphics,
+                        using an ellipse for the top and lines
+                        down to the tip.
+                    </p>
+                    <span>Python • Turtle • Computer Graphics</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="img/cone-3d.png"
+                     alt="3D cone made with p5.js">
+
+                <div class="project-info">
+                    <h3>3D Graphics Visualization</h3>
+                    <p>
+                        An interactive 3D cone built with p5.js,
+                        generated from points around a circle,
+                        with mouse rotation and zoom.
+                    </p>
+                    <span>JavaScript • p5.js • Computer Graphics</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="img/array-simulation.png"
+                     alt="Array simulation project">
+
+                <div class="project-info">
+                    <h3>Array Simulation Tool</h3>
+                    <p>
+                        An interactive tool that demonstrates how
+                        arrays store data, with push and pop
+                        operations and input validation.
+                    </p>
+                    <span>JavaScript • Data Structures</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <h3>Hennet<span>.</span></h3>
+
+        <p>
+            © 2026 Hennet Jean O. Perez.
+            All Rights Reserved.
+        </p>
+
+        <a href="#home">Back to Top ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
